@@ -1,0 +1,50 @@
+name: Build education analysis outputs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "notebooks/**"
+      - "requirements.txt"
+      - ".github/workflows/build-analysis.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt nbconvert
+      - name: Download official statistical report
+        run: |
+          mkdir -p data/raw
+          curl --fail --location --retry 3 --retry-delay 5 \
+            --user-agent "Mozilla/5.0 (compatible; EducationDataResearch/1.0)" \
+            "https://www.mopse.gov.zw/wp-content/uploads/2026/11/2026-Annual-Statistical-Report.pdf" \
+            --output "data/raw/2026 Annual Statistical Report.pdf"
+          test $(wc -c < "data/raw/2026 Annual Statistical Report.pdf") -gt 5000000
+      - name: Execute notebook
+        run: |
+          jupyter nbconvert --to notebook --execute "notebooks/Education Analysis.ipynb" \
+            --output "/tmp/Education Analysis Executed.ipynb" \
+            --ExecutePreprocessor.timeout=1800
+      - name: Commit processed datasets and charts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "data/processed" "outputs/charts"
+          if ! git diff --cached --quiet; then
+            git commit -m "Add generated education datasets and visualizations"
+            git push
+          fi
