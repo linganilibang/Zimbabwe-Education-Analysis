@@ -1,0 +1,31 @@
+Province,trainedTeachers,totalTeachers,totalPupils,pupilTeacherRatio,pupilTrainedTeacherRatio,educationLevel,untrainedTeachers,trainedPercentage
+Bulawayo,1192,1607,28317,18,24,ECD,415,74.18
+Harare,1803,2218,49541,22,27,ECD,415,81.29
+Manicaland,2653,3514,97608,28,37,ECD,861,75.5
+Mashonaland Central,1787,2329,71943,31,40,ECD,542,76.73
+Mashonaland East,2389,2605,74270,29,31,ECD,216,91.71
+Mashonaland West,2061,2461,74881,30,36,ECD,400,83.75
+Masvingo,2555,2881,94960,33,37,ECD,326,88.68
+Matabeleland North,1119,1404,46114,33,41,ECD,285,79.7
+Matabeleland South,1219,1384,44721,32,37,ECD,165,88.08
+Midlands,3182,3626,98068,27,31,ECD,444,87.76
+Bulawayo,4234,4340,116930,27,28,Primary,106,97.56
+Harare,9308,9665,320375,33,34,Primary,357,96.31
+Manicaland,13225,13475,432335,32,33,Primary,250,98.14
+Mashonaland Central,7998,8303,268426,32,34,Primary,305,96.33
+Mashonaland East,10062,10298,316313,31,31,Primary,236,97.71
+Mashonaland West,10030,10378,333145,32,33,Primary,348,96.65
+Masvingo,11017,11129,363355,33,33,Primary,112,98.99
+Matabeleland North,5072,5233,167348,32,33,Primary,161,96.92
+Matabeleland South,4864,4947,155789,31,32,Primary,83,98.32
+Midlands,11068,11266,363537,32,33,Primary,198,98.24
+Bulawayo,3011,3316,61073,18,20,Secondary,305,90.8
+Harare,6434,7535,151851,20,24,Secondary,1101,85.39
+Manicaland,7899,8423,180042,21,23,Secondary,524,93.78
+Mashonaland Central,3857,4270,93497,22,24,Secondary,413,90.33
+Mashonaland East,5913,6527,139485,21,24,Secondary,614,90.59
+Mashonaland West,5551,6127,132826,22,24,Secondary,576,90.6
+Masvingo,6098,6546,163309,25,27,Secondary,448,93.16
+Matabeleland North,2858,3068,65986,22,23,Secondary,210,93.16
+Matabeleland South,2824,2981,67786,23,24,Secondary,157,94.73
+Midlands,5909,6477,154531,24,26,Secondary,568,91.23

@@ -1,0 +1,29 @@
+Reason,maleDropouts,femaleDropouts,totalDropouts,educationLevel,percentageShare
+Financial,2258,1816,4074,Primary,40.81
+Reason Unknown (Absconded),2007,1368,3375,Primary,33.81
+Long Walking Distance,342,328,670,Primary,6.71
+Other,217,169,386,Primary,3.87
+Death,205,166,371,Primary,3.72
+Child labour,214,100,314,Primary,3.15
+Illness,104,108,212,Primary,2.12
+Religion Related,100,79,179,Primary,1.79
+Pupils with Special Needs (Specific to disability),86,56,142,Primary,1.42
+Marriage,3,107,110,Primary,1.1
+Pregnancy,0,65,65,Primary,0.65
+Violence (including bullying),34,27,61,Primary,0.61
+Harassment (including sexual),4,11,15,Primary,0.15
+Expulsion,5,4,9,Primary,0.09
+Financial,4947,4296,9243,Secondary,35.68
+Reason Unknown (Absconded),4140,2763,6903,Secondary,26.64
+Marriage,126,3867,3993,Secondary,15.41
+Pregnancy,31,2291,2322,Secondary,8.96
+Long Walking Distance,548,532,1080,Secondary,4.17
+Other,595,336,931,Secondary,3.59
+Child labour,355,205,560,Secondary,2.16
+Illness,118,171,289,Secondary,1.12
+Death,117,89,206,Secondary,0.8
+Religion Related,48,97,145,Secondary,0.56
+Pupils with Special Needs (Specific to disability),41,40,81,Secondary,0.31
+Expulsion,39,32,71,Secondary,0.27
+Violence (including bullying),53,15,68,Secondary,0.26
+Harassment (including sexual),5,11,16,Secondary,0.06

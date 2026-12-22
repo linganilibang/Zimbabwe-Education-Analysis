@@ -1,0 +1,11 @@
+Province,primaryToLower,lowerToUpper,primaryToUpper,overallRank,rankingNote
+Matabeleland South,38.5,49.61,88.11,1,Ranked
+Matabeleland North,42.37,45.2,87.57,2,Ranked
+Masvingo,36.73,47.4,84.13,3,Ranked
+Midlands,34.32,48.8,83.12,4,Ranked
+Manicaland,37.65,41.09,78.74,5,Ranked
+Mashonaland Central,35.78,41.59,77.37,6,Ranked
+Mashonaland West,28.26,43.83,72.09,7,Ranked
+Mashonaland East,25.35,44.49,69.84,8,Ranked
+Harare,22.28,37.71,59.99,9,Ranked
+Bulawayo,35.06,55.55,90.61,,Unranked because a school NER falls outside 0 to 100%
