@@ -62,7 +62,7 @@ The Grade 2 English and Mathematics percentages were transcribed from Figures
 
 ## Run this analysis
 
-1. Download the [official 2026 Annual Statistical Report (PDF)](https://www.mopse.gov.zw/wp-content/uploads/2026/11/2026-Annual-Statistical-Report.pdf) and save it in `data/raw/` as `2026 Annual Statistical Report.pdf`, unless already present.
+1. Download the [official 2026 Annual Statistical Report (PDF)](https://mopse.gov.zw/wp-content/uploads/2026/11/2026-Annual-Statistical-Report.pdf) and save it in `data/raw/` as `2026 Annual Statistical Report.pdf`, unless already present.
 2. From the project directory, run `python -m pip install -r requirements.txt`.
 3. Launch `jupyter notebook` and open `notebooks/Education Analysis.ipynb`.
 4. Restart the kernel and run all cells in order. Outputs will be refreshed.
@@ -73,7 +73,7 @@ and checks key extracted totals against the published national totals.
 ## Files
 
 - `notebooks/Education Analysis.ipynb`: full reproducible analysis.
-- `data/raw/`: place the [official source document](https://www.mopse.gov.zw/wp-content/uploads/2026/11/2026-Annual-Statistical-Report.pdf) here to reproduce the analysis.
+- `data/raw/`: place the [official source document](https://mopse.gov.zw/wp-content/uploads/2026/11/2026-Annual-Statistical-Report.pdf) here to reproduce the analysis.
 - `data/processed/`: **18 CSV exports**, including optional sensitivity checks.
 - `outputs/charts/`: **11 charts** produced by the notebook.
 - `requirements.txt`: Python dependencies.
@@ -82,7 +82,7 @@ and checks key extracted totals against the published national totals.
 
 Ministry of Primary and Secondary Education (Zimbabwe), *2026 Annual Statistical Report*.
 
-**Official report:** [2026 Annual Statistical Report (PDF, Ministry of Primary and Secondary Education)](https://www.mopse.gov.zw/wp-content/uploads/2026/11/2026-Annual-Statistical-Report.pdf).
+**Official report:** [2026 Annual Statistical Report (PDF, Ministry of Primary and Secondary Education)](https://mopse.gov.zw/wp-content/uploads/2026/11/2026-Annual-Statistical-Report.pdf).
 
 See the notebook introduction for the source table and figure numbers used.
 
