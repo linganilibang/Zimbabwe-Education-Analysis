@@ -1,0 +1,7 @@
+notebook>=7
+pymupdf>=1.24.3
+pdfplumber>=0.11
+pandas>=2.1
+matplotlib>=3.8
+seaborn>=0.13.2
+scipy>=1.11
