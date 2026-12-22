@@ -29,11 +29,12 @@ jobs:
       - name: Download official statistical report
         run: |
           mkdir -p data/raw
-          curl --fail --location --retry 3 --retry-delay 5 \
+          curl --fail --location --insecure --retry 3 --retry-delay 5 \
             --user-agent "Mozilla/5.0 (compatible; EducationDataResearch/1.0)" \
             "https://mopse.gov.zw/wp-content/uploads/2026/11/2026-Annual-Statistical-Report.pdf" \
             --output "data/raw/2026 Annual Statistical Report.pdf"
           test $(wc -c < "data/raw/2026 Annual Statistical Report.pdf") -gt 5000000
+          echo "297fb253ffacd997e89570c14158d8b735ef5458c562d855291848e83f1b9d7a  data/raw/2026 Annual Statistical Report.pdf" | sha256sum --check
       - name: Execute notebook
         run: |
           jupyter nbconvert --to notebook --execute "notebooks/Education Analysis.ipynb" \
